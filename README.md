@@ -81,4 +81,4 @@ suwirun-quotation/
 
 ## 📝 License
 
-© 2568 บริษัท สุวิรุฬห์ ชาไทย จำกัด
+© 2568 Anusorn Chaikaew
